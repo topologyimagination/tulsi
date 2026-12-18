@@ -1,6 +1,6 @@
 # Tulsi
 
-[Interactive example](https://tulsilab.github.io/) · [PyPI](https://pypi.org/project/tulsi/)
+[Interactive example](https://imaginetopology.github.io/) · [PyPI](https://pypi.org/project/tulsi/)
 
 Generate multidimensional scalar fields with NumPy. Use a single Gaussian to test a filter, or combine seeded peaks and valleys to compare algorithms on the same input.
 
@@ -18,7 +18,7 @@ scalar_grid = tulsi.create_random_gaussians((80, 224), 9, 6, 14, random_seed=42)
 
 This field combines nine Gaussian peaks with standard deviations between 6 and 14 grid cells.
 
-![Nine Gaussian peaks on an 80 by 224 grid, with white contours at equal field values.](https://raw.githubusercontent.com/tulsilab/tulsi/main/examples/gaussians.png)
+![Nine Gaussian peaks on an 80 by 224 grid, with white contours at equal field values.](https://raw.githubusercontent.com/imaginetopology/tulsi/main/examples/gaussians.png)
 
 All three functions return NumPy arrays with dtype `float32`. Coordinates follow NumPy axis order, so a 2D center is given as `(row, column)`.
 
